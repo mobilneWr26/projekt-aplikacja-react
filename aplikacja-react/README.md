@@ -56,6 +56,7 @@ Aby uruchomić projekt lokalnie:
 Projekt nie wymaga dodatkowej konfiguracji.
 
 Aby otworzyć wersję online aplikacji wejdź w link: 
+###      projekt-aplikacja-react.vercel.app ###
 
 ## Struktura folderów 
 ```text
@@ -97,7 +98,9 @@ API udostępnia informacje o państwach(np. nazwy, flagi, stolice, powierzchnia,
 Aplikacja nie wymaga klucza API.
 
 ## Link do wersji online 
-
+```text
+projekt-aplikacja-react.vercel.app
+```
 ## Schemat komponentów 
 ```text
 main.jsx
