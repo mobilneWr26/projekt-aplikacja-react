@@ -46,6 +46,7 @@ Aby uruchomić projekt lokalnie:
 3. Upewnij się, że masz zainstalowane Node.js i npm, jeśli  nie pobierz potrzebne rzeczy. 
 4. Otwórz terminal w głównym folderze projektu.
 5. Uruchom aplikację poleceniem:
+
     ```bash
     npm run dev
     ```
